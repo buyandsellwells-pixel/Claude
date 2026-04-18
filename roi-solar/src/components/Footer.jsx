@@ -1,3 +1,10 @@
+import logo from "../assets/logo.png";
+/*
+  [PLACEHOLDER] On the dark-navy footer, a white/light-on-transparent
+  version of the logo reads best. If you have one, save it as
+  src/assets/logo-light.png and swap the import below.
+*/
+
 const LINKS = [
   { href: "#how-it-works", label: "How It Works" },
   { href: "#our-work", label: "Our Work" },
@@ -13,8 +20,14 @@ export default function Footer() {
       <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid gap-10 md:grid-cols-3">
           <div>
-            <div className="text-2xl font-extrabold tracking-tight">
-              ROI<span className="text-[var(--color-cta)]">.</span>Solar
+            <div className="flex items-center gap-2.5 text-2xl font-extrabold tracking-tight">
+              <img
+                src={logo}
+                alt=""
+                aria-hidden="true"
+                className="h-10 w-10 object-contain invert brightness-0 opacity-90"
+              />
+              R.O.I. Solar<span className="text-[var(--color-cta)]"> Inc.</span>
             </div>
             <p className="mt-3 text-white/70 max-w-sm">
               Family-Owned Solar Installation — Central Valley, CA.

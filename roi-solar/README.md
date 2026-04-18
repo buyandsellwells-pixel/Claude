@@ -44,13 +44,16 @@ Sections render in this order (all on one page, smooth-scroll anchored):
 Every placeholder is clearly marked with `[PLACEHOLDER]` comments in the source.
 
 ### 1. Hero image
-Drop the final hero image at:
+The site imports `src/assets/hero.jpg`. A **1×1 placeholder JPEG** ships there so the build works. Overwrite it with the real technician + Powerwall photo at the same path:
 
 ```
-src/assets/hero.jpg   (or hero.png — update the import in src/components/Hero.jsx)
+src/assets/hero.jpg
 ```
 
-The site currently imports `src/assets/hero.png`. The image is displayed full-width with a `rgba(0,0,0,0.55)` dark overlay so the white headline remains legible. Recommended dimensions: **2400 × 1400 px**, JPG, under 400 KB.
+Recommended: 2400 × 1400 JPG, under ~400 KB. The hero overlays `rgba(0,0,0,0.55)` so the white headline stays legible.
+
+### 1b. Brand logo
+The Navbar and Footer import `src/assets/logo.png` and render it next to the wordmark. A **1×1 transparent placeholder PNG** ships there. Overwrite it with the real R.O.I. Solar Inc. logo (transparent background, ~400×400 PNG or SVG; the clean black line-art version is ideal for the light navbar). The footer auto-inverts the logo to appear white on the dark-navy background — if the result looks off, drop a light/white version at `src/assets/logo-light.png` and update the import in `Footer.jsx`.
 
 ### 2. GoHighLevel consultation form
 Open `src/components/ConsultationForm.jsx` and replace the `GHL_EMBED_HTML` constant with the iframe/JS snippet copied from GoHighLevel for form ID `tQMZjf7ZyfNyU4maORxC`.

@@ -1,4 +1,12 @@
 import { useEffect, useState } from "react";
+import logo from "../assets/logo.png";
+/*
+  [PLACEHOLDER] Brand logo.
+  A 1×1 transparent PNG stand-in ships at src/assets/logo.png.
+  Replace that file (same filename) with the real R.O.I. Solar Inc. logo
+  — transparent PNG, roughly 400×400, clean/black version preferred for the
+  light navbar.
+*/
 
 const NAV_LINKS = [
   { href: "#how-it-works", label: "How It Works" },
@@ -36,9 +44,15 @@ export default function Navbar() {
       }`}
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
-        <a href="#top" className="flex items-center gap-2" aria-label="ROI Solar home">
+        <a href="#top" className="flex items-center gap-2.5" aria-label="ROI Solar home">
+          <img
+            src={logo}
+            alt=""
+            aria-hidden="true"
+            className="h-9 w-9 sm:h-10 sm:w-10 object-contain"
+          />
           <span className="text-xl sm:text-2xl font-extrabold tracking-tight text-[var(--color-ink)]">
-            ROI<span className="text-[var(--color-cta)]">.</span>Solar
+            R.O.I. Solar<span className="text-[var(--color-cta)]"> Inc.</span>
           </span>
         </a>
 
@@ -96,8 +110,9 @@ export default function Navbar() {
           }`}
         >
           <div className="flex items-center justify-between px-5 py-4 border-b border-[var(--color-border-soft)]">
-            <span className="text-xl font-extrabold tracking-tight">
-              ROI<span className="text-[var(--color-cta)]">.</span>Solar
+            <span className="flex items-center gap-2 text-xl font-extrabold tracking-tight">
+              <img src={logo} alt="" aria-hidden="true" className="h-8 w-8 object-contain" />
+              R.O.I. Solar<span className="text-[var(--color-cta)]"> Inc.</span>
             </span>
             <button
               type="button"

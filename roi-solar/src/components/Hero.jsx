@@ -1,8 +1,9 @@
-import heroImg from "../assets/hero.png";
+import heroImg from "../assets/hero.jpg";
 /*
   [PLACEHOLDER] Hero background image.
-  Drop the final /src/assets/hero.jpg (or .png) in place of the current file.
-  Current import points to: src/assets/hero.png
+  A 1×1 JPEG stand-in is shipped at src/assets/hero.jpg so the build works.
+  REPLACE that file (same filename) with the real technician + Powerwall photo.
+  Recommended: 2400×1400 JPG, under ~400 KB.
 */
 
 export default function Hero() {
